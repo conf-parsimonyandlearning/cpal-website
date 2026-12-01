@@ -31,7 +31,7 @@ Selected Rising Stars are expected to participate in CPAL 2027 in person. The pr
 
 ## Application Requirements
 
-The application will request:
+Prepare **one PDF** containing all of the following:
 
 - name and contact information;
 - a current CV/resume;
@@ -39,7 +39,7 @@ The application will request:
 - a **one-page research statement** describing research goals, current or potential projects, and long-term career goals; and
 - the names and email addresses of **one or two references**.
 
-Submit your application through the [Rising Stars OpenReview portal](https://openreview.net/group?id=CPAL.cc/2027/Rising_Stars_Track).
+Enter your tentative poster or presentation title in the OpenReview **Title** field and upload the combined PDF through the [Rising Stars OpenReview portal](https://openreview.net/group?id=CPAL.cc/2027/Rising_Stars_Track). Your application PDF will be kept private, including if you are selected for the award.
 
 ## Eligibility and Guidelines
 
