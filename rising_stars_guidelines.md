@@ -16,7 +16,7 @@ The Rising Stars Award is a **separate call for applications**, not a paper-subm
 
 ## Key Dates
 
-- **Applications due:** December 15, 2026
+- **Applications due:** December 17, 2026
 - **Notification:** January 21, 2027
 - **Conference:** March 23–26, 2027, Tokyo, Japan
 
