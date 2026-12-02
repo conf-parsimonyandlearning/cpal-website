@@ -38,6 +38,8 @@ CPAL 2027 invites theoretical, methodological, empirical, and systems contributi
 
 ## News
 
+- **December 2, 2026:** CPAL 2027 has extended its [final submission deadlines]({{ '/deadlines/' | relative_url }}). Proceedings papers are due December 12, tutorial proposals December 15, and Rising Stars applications December 17. All deadlines are 23:59 AoE.
+
 - **November 10, 2026:** [CPAL 2027 introduces a reciprocal reviewing requirement for the Proceedings Track.]({{ '/call_for_papers/' | relative_url }}#reciprocal-reviewing-requirement)
 
 ## Important Dates

@@ -8,7 +8,7 @@ nav_order: 2
 
 # Timeline
 
-**December 10, 2026: Tutorial proposal deadline**<br>
+**December 15, 2026: Tutorial proposal deadline**<br>
 **January 14, 2027: Tutorial results announced**<br>
 **March 23–26, 2027: Conference held in Tokyo, Japan**
 

@@ -117,7 +117,7 @@ If no author is qualified, or all qualified authors already serve as CPAL 2027 A
 
 Submissions that neither register a reviewer nor qualify for an exemption may be desk rejected at the discretion of the Program Chairs.
 
-Authors who submitted before this requirement was introduced should edit their submission on OpenReview and complete the new fields before the submission deadline (December 5, 2026, AoE).
+Authors who submitted before this requirement was introduced should edit their submission on OpenReview and complete the new fields before the submission deadline ({{ site.data.paper_deadlines.proceedings.date }}, AoE).
 
 ### Recent Spotlight Track (non-archival)
 
