@@ -7,14 +7,14 @@ nav_order: 85
 
 # Sponsors
 
-We thank **HKU IDS**, **ELLIS**, and **KRAFTON** for their generous support of CPAL 2027 in Tokyo.
+We thank **HKU IDS**, **ELLIS Institute Tübingen**, and **KRAFTON** for their generous support of CPAL 2027 in Tokyo.
 
 {% include sponsor_logos.html %}
 
 | Sponsor | Contribution |
 |:---|---:|
 | HKU IDS | USD 15,000 |
-| ELLIS | EUR 5,000 |
+| ELLIS Institute Tübingen | EUR 5,000 |
 | KRAFTON | USD 5,000 |
 
 Sponsorship supports travel grants and registration waivers, conference venue and poster-session costs, technical support, and travel and accommodation for keynote speakers.
