@@ -60,5 +60,7 @@ Both deadlines are **23:59 Anywhere on Earth (AoE)**. [View the full schedule]({
 
 ## Conference Sponsors
 
-CPAL 2027 welcomes support from industry, foundations, research organizations, and other partners. See the [Sponsors]({{ '/sponsors/' | relative_url }}) page and the [CPAL 2027 Sponsorship Prospectus]({{ '/sponsorship_opportunities/' | relative_url }}) for sponsorship opportunities.
+We thank **HKU IDS**, **ELLIS**, and **KRAFTON** for supporting CPAL 2027 and helping more students attend the conference.
+
+See the [Sponsors]({{ '/sponsors/' | relative_url }}) page and the [CPAL 2027 Sponsorship Prospectus]({{ '/sponsorship_opportunities/' | relative_url }}) for sponsorship opportunities.
 
