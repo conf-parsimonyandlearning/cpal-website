@@ -88,3 +88,13 @@
   photo_x: "-16%"
   photo_y: "71%"
   source: "https://www3.ntu.edu.sg/home/ASYSOng/home.html"
+- name: "Difan Zou"
+  surname: "Zou"
+  affiliation: "The University of Hong Kong"
+  website: "https://difanzou.github.io/"
+  photo: "difan-zou.jpg"
+  photo_position: "50% 50%"
+  photo_scale: 2.25
+  photo_x: "34%"
+  photo_y: "24%"
+  source: "https://difanzou.github.io/"
