@@ -60,7 +60,7 @@ Both deadlines are **23:59 Anywhere on Earth (AoE)**. [View the full schedule]({
 
 ## Conference Sponsors
 
-We thank **HKU IDS**, **ELLIS**, and **KRAFTON** for supporting CPAL 2027 and helping more students attend the conference.
+We thank **HKU IDS**, **ELLIS Institute Tübingen**, and **KRAFTON** for supporting CPAL 2027 and helping more students attend the conference.
 
 {% include sponsor_logos.html %}
 
