@@ -7,9 +7,17 @@ nav_order: 85
 
 # Sponsors
 
-CPAL 2027 welcomes sponsorship from industry, foundations, research organizations, and other partners who share the conference's goal of advancing parsimonious learning across theory, algorithms, systems, and applications.
+We thank **HKU IDS**, **ELLIS**, and **KRAFTON** for their generous support of CPAL 2027 in Tokyo.
+
+| Sponsor | Contribution |
+|:---|---:|
+| HKU IDS | USD 15,000 |
+| ELLIS | EUR 5,000 |
+| KRAFTON | USD 5,000 |
 
 Sponsorship supports travel grants and registration waivers, conference venue and poster-session costs, technical support, and travel and accommodation for keynote speakers.
+
+## Become a sponsor
 
 Organizations interested in supporting CPAL 2027 are invited to contact **Wei Huang** ([wei.huang.vr@riken.jp](mailto:wei.huang.vr@riken.jp)) or **Ambar Pal** ([ambarpal.cs@gmail.com](mailto:ambarpal.cs@gmail.com)).
 
