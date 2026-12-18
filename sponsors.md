@@ -9,6 +9,8 @@ nav_order: 85
 
 We thank **HKU IDS**, **ELLIS**, and **KRAFTON** for their generous support of CPAL 2027 in Tokyo.
 
+{% include sponsor_logos.html %}
+
 | Sponsor | Contribution |
 |:---|---:|
 | HKU IDS | USD 15,000 |
