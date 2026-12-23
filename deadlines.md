@@ -11,6 +11,8 @@ nav_order: 2
 
 ## Main Conference
 
+[Registration opens]({{ '/registration/' | relative_url }}): December 25, 2026
+
 | Event | Date | Countdown |
 |:--|:--|:--|
 | **CPAL 2027** | **March 23–26, 2027** | <span class="cpal-countdown" data-countdown="2027-03-23T00:00:00+09:00"></span> |

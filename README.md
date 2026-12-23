@@ -38,6 +38,8 @@ CPAL 2027 invites theoretical, methodological, empirical, and systems contributi
 
 ## News
 
+- [Registration opens on December 25, 2026]({{ '/registration/' | relative_url }})
+
 - **December 13, 2026:** The [Proceedings Track]({{ '/call_for_papers/' | relative_url }}#proceedings-track-archival) submission deadline has been extended to **December 17, 2026, 23:59 AoE**, one day after ICLR 2027 final decisions (December 16). All other dates, including review release (January 11) and notification (February 1), are unchanged. See [Key Dates]({{ '/deadlines/' | relative_url }}).
 
 - **December 2, 2026:** CPAL 2027 has extended its [final submission deadlines]({{ '/deadlines/' | relative_url }}). Proceedings papers are due December 12, tutorial proposals December 15, and Rising Stars applications December 17. All deadlines are 23:59 AoE.

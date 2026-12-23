@@ -9,6 +9,54 @@ nav_order: 2
 
 # Registration
 
-CPAL 2027 is an **in-person conference** taking place **March 23–26, 2027** at **Hitotsubashi Hall in Tokyo, Japan**.
+Registration for CPAL 2027 opens on **December 25, 2026**.
 
-At least one author of each accepted Proceedings or Recent Spotlight contribution must register for CPAL 2027 and present the work in person. Venue and transportation information is available on the [Logistics and Venue]({{ site.baseurl }}/venue/) page.
+[Register for CPAL 2027](https://smartconf.jp/auth/entry/cpal2027){: .btn .btn-primary .fs-5 target="_blank" rel="noopener noreferrer" }
+
+Registration is handled by the conference secretariat (PCO, Inc.) through the SMART Conference system.
+
+## Registration fees
+
+| Category | Fee |
+|:--|--:|
+| Full Registration | JPY 65,000 |
+| Student Registration | JPY 30,000 |
+
+- Both categories include the tutorials on March 23 and the main conference on March 24–26, 2027.
+- Fees are in Japanese yen and include 10% consumption tax.
+- **Student registrants:** please upload a copy of your student ID in the registration form.
+- At least one author of each accepted Proceedings or Recent Spotlight contribution must register and present in person.
+
+CPAL 2027 is an **in-person conference** taking place **March 23–26, 2027** at **Hitotsubashi Hall in Tokyo, Japan**. Venue and transportation information is available on the [Logistics and Venue]({{ site.baseurl }}/venue/) page.
+
+## Payment
+
+- **Credit card only:** Visa, Mastercard, JCB, American Express, Diners Club. UnionPay is not supported.
+- If you cannot pay with a supported card, contact the Secretariat ([cpal2027@pcojapan.jp](mailto:cpal2027@pcojapan.jp)) about payment by bank transfer. Bank transfers are handled case by case, in JPY, with all transfer charges borne by the participant.
+- You can download your receipt and paid invoice from the registration system after payment is complete.
+
+## Cancellation policy
+
+If you cancel your registration or are unable to attend, including because your visa application is denied, your registration fee is non-refundable, except where a refund is required by applicable law.
+
+## How to register
+
+1. Click the button above and create a SMART Conference account, or log in if you already have one.
+2. Open "Participant Register" and fill in the registration form.
+3. Select your registration category and pay by credit card.
+
+**Note:** the message "Your registration as a participant has been completed" appears before the registration form. **Your registration is complete only after payment, or after a valid complimentary registration code has been applied.**
+
+**Name badge:** the display name, affiliation and country/region you enter in the form are printed on your badge.
+
+## Visa invitation letters
+
+If you need an invitation letter for a visa application, select "Yes" in the registration form and enter your full name as shown in your passport and your nationality. Invitation letters are issued by the CPAL 2027 Organizing Committee.
+
+## Contact
+
+**Registration and payment:** Secretariat of CPAL 2027 (PCO, Inc.), [cpal2027@pcojapan.jp](mailto:cpal2027@pcojapan.jp).
+
+The Secretariat is closed from December 29, 2026 to January 4, 2027 and reopens on January 5.
+
+**Other questions:** [pcs@cpal.cc](mailto:pcs@cpal.cc)
