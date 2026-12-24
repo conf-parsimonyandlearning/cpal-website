@@ -31,7 +31,7 @@ CPAL 2027 is an **in-person conference** taking place **March 23–26, 2027** at
 ## Payment
 
 - **Credit card only:** Visa, Mastercard, JCB, American Express, Diners Club. UnionPay is not supported.
-- If you cannot pay with a supported card, contact the Secretariat ([cpal2027@pcojapan.jp](mailto:cpal2027@pcojapan.jp)) about payment by bank transfer. Bank transfers are handled case by case, in JPY, with all transfer charges borne by the participant.
+- If you cannot pay with a supported card, contact the Secretariat ([cpal2027@pcojapan.jp](mailto:cpal2027@pcojapan.jp)).
 - You can download your receipt and paid invoice from the registration system after payment is complete.
 
 ## Cancellation policy
