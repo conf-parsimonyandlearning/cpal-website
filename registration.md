@@ -46,7 +46,7 @@ If you cancel your registration or are unable to attend, including because your 
 
 **Note:** the message "Your registration as a participant has been completed" appears before the registration form. **Your registration is complete only after payment, or after a valid complimentary registration code has been applied.**
 
-**Name badge:** the display name, affiliation and country/region you enter in the form are printed on your badge.
+**Name badge:** Your display name and affiliation will be printed on your badge.
 
 ## Visa invitation letters
 
