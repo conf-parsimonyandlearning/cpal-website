@@ -1,9 +1,9 @@
-<ul class="home-date-cards" aria-label="Important submission dates">
-  {% assign deadline_keys = "proceedings,spotlight" | split: "," %}
+<ul class="home-date-cards" aria-label="Important dates for authors">
+  {% assign deadline_keys = "reviews,spotlight,notification" | split: "," %}
   {% for key in deadline_keys %}
   {% assign deadline = site.data.paper_deadlines[key] %}
   <li class="home-date-card">
-    <span class="home-date-label">{{ deadline.label }}</span>
+    <span class="home-date-label">{{ deadline.label }}{% if key == "spotlight" %} (23:59 AoE){% endif %}</span>
     <strong class="home-date-value">{{ deadline.date }}</strong>
   </li>
   {% endfor %}
