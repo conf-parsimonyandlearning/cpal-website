@@ -16,14 +16,14 @@ Registration is now open.
 
 Registration is handled by the conference secretariat (PCO, Inc.) through the SMART Conference system.
 
-Interested in helping at the conference? See the [Call for Student Volunteers]({{ '/call_for_student_volunteers/' | relative_url }}).
-
 ## Registration fees
 
 | Category | Fee |
 |:--|--:|
 | Full Registration | JPY 65,000 |
 | Student Registration | JPY 30,000 |
+
+**Selected student volunteers receive a full registration fee waiver** in exchange for their service. See the [Call for Student Volunteers]({{ '/call_for_student_volunteers/' | relative_url }}) to apply.
 
 - Both categories include the tutorials on March 23 and the main conference on March 24–26, 2027.
 - Fees are in Japanese yen and include 10% consumption tax.
