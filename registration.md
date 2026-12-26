@@ -8,9 +8,11 @@ nav_order: 2
 
 # Registration
 
-Registration for CPAL 2027 opens on **December 25, 2026**.
+Registration is now open.
 
 [Register for CPAL 2027](https://smartconf.jp/auth/entry/cpal2027){: .btn .btn-primary .fs-5 target="_blank" rel="noopener noreferrer" }
+
+[Participant Registration Guide (PDF)]({{ '/assets/CPAL-2027-participant-registration-guide.pdf' | relative_url }})
 
 Registration is handled by the conference secretariat (PCO, Inc.) through the SMART Conference system.
 
