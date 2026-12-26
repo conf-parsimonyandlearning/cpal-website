@@ -22,9 +22,7 @@ to be held at **Hitotsubashi Hall in Tokyo, Japan**.
 
 [Register for CPAL 2027]({{ '/registration/' | relative_url }}){: .btn .btn-primary .fs-5 .mb-4 }
 [Student Volunteers]({{ '/call_for_student_volunteers/' | relative_url }}){: .btn .mb-4 }
-
 [Recent Spotlight Track](https://openreview.net/group?id=CPAL.cc/2027/Recent_Spotlight_Track){: .btn .mb-4 }
-[Tutorial Track · Submit a Proposal](https://openreview.net/group?id=CPAL.cc/2027/Tutorial_Track){: .btn .mb-4 }
 
 ## News
 
