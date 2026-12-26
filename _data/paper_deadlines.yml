@@ -2,7 +2,15 @@ proceedings:
   label: Proceedings paper deadline
   date: December 17, 2026
   timestamp: "2026-12-17T23:59:59-12:00"
+reviews:
+  label: Proceedings reviews released
+  date: January 11, 2027
+  timestamp: "2027-01-11T23:59:59-12:00"
 spotlight:
   label: Recent Spotlight submission deadline
   date: January 18, 2027
   timestamp: "2027-01-18T23:59:59-12:00"
+notification:
+  label: Proceedings and Recent Spotlight decisions
+  date: February 1, 2027
+  timestamp: "2027-02-01T23:59:59-12:00"
