@@ -16,6 +16,8 @@ Registration is now open.
 
 Registration is handled by the conference secretariat (PCO, Inc.) through the SMART Conference system.
 
+Interested in helping at the conference? See the [Call for Student Volunteers]({{ '/call_for_student_volunteers/' | relative_url }}).
+
 ## Registration fees
 
 | Category | Fee |
