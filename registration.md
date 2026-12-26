@@ -3,7 +3,7 @@ layout: page
 title: Registration
 permalink: /registration/
 parent: Register & Attend
-nav_order: 2
+nav_order: 1
 ---
 
 # Registration
@@ -30,7 +30,7 @@ Registration is handled by the conference secretariat (PCO, Inc.) through the SM
 - **Student registrants:** please upload a copy of your student ID in the registration form.
 - At least one author of each accepted Proceedings or Recent Spotlight contribution must register and present in person.
 
-CPAL 2027 is an **in-person conference** taking place **March 23–26, 2027** at **Hitotsubashi Hall in Tokyo, Japan**. Venue and transportation information is available on the [Logistics and Venue]({{ site.baseurl }}/venue/) page.
+CPAL 2027 is an **in-person conference** taking place **March 23–26, 2027** at **Hitotsubashi Hall in Tokyo, Japan**. See [Venue & Transportation]({{ '/venue/' | relative_url }}) for directions and maps.
 
 ## Payment
 
@@ -54,7 +54,7 @@ If you cancel your registration or are unable to attend, including because your 
 
 ## Visa invitation letters
 
-If you need an invitation letter for a visa application, select "Yes" in the registration form and enter your full name as shown in your passport and your nationality. Invitation letters are issued by the CPAL 2027 Organizing Committee.
+If you need an invitation letter, select **Yes** in the registration form and enter your full name and nationality exactly as shown on your passport. See [Visa Information]({{ '/visa/' | relative_url }}) for the next steps and official guidance.
 
 ## Contact
 

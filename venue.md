@@ -1,13 +1,12 @@
 ---
 layout: page
-nav_exclude: true
-title: Logistics and Venue
+title: Venue & Transportation
 permalink: /venue/
 parent: Register & Attend
-nav_order: 1
+nav_order: 2
 ---
 
-# Important Information
+# Venue & Transportation
 
 CPAL 2027 will take place **March 23–26, 2027** at **Hitotsubashi Hall (一橋講堂)** in central Tokyo. The hall is part of Hitotsubashi University's Chiyoda Campus and is located inside the **National Center of Sciences (学術総合センター)**.
 
