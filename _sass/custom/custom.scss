@@ -282,10 +282,12 @@ $content-width-0: 1200px;
   }
 }
 
-.home-leadership-list {
+.home-committee .home-leadership-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem 1.5rem;
+  max-width: 28rem;
+  margin: 2rem auto;
+  gap: 2rem 1rem;
   list-style: none;
   padding-left: 0;
 
@@ -293,15 +295,17 @@ $content-width-0: 1200px;
   > li::before { display: none; }
 }
 
-.home-leadership-affiliation {
-  display: block;
-  font-size: 0.875rem;
-  overflow-wrap: anywhere;
+.home-leadership-list > .home-chair-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  text-align: center;
 }
 
-@media (max-width: 600px) {
-  .home-leadership-list { grid-template-columns: 1fr; }
-}
+.home-chair-card .organizer-photo-link { margin: 0; }
+.home-chair-card .organizer-photo { border-radius: 0; }
+.home-leadership-affiliation { overflow-wrap: anywhere; }
 
 .home-date-cards {
   display: grid;
@@ -328,20 +332,6 @@ $content-width-0: 1200px;
 .home-date-label { font-size: 0.875rem; line-height: 1.5; }
 .home-date-value { color: #194e60; font-size: 1.125rem; line-height: 1.4; }
 
-.home-leadership-list > .home-chair-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 1.5rem 1rem;
-  border: 1px solid #e4e8eb;
-  border-radius: 8px;
-  text-align: center;
-}
-
-.home-chair-card .organizer-photo-link { margin: 0 0 0.5rem; }
-.home-chair-name { font-weight: 600; }
-
 @media (max-width: 600px) {
   .home-date-cards { grid-template-columns: 1fr; }
 }
@@ -360,18 +350,23 @@ $content-width-0: 1200px;
 }
 .keynote-card { text-align: center; min-width: 0; }
 .keynote-photo-link { display: inline-block; }
+.keynote-photo-frame { display: block; background: #f2f5f7; }
+.home-chair-card .organizer-photo-wrap,
 .keynote-photo-frame {
-  display: block;
   width: 140px;
   height: 140px;
   max-width: 100%;
   overflow: hidden;
   border-radius: 25%;
-  background: #f2f5f7;
 }
 .keynote-photo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.main-content .home-chair-name,
 .main-content .keynote-name { font-size: 1rem !important; font-weight: 600; margin: 0.75rem 0 0.35rem; }
+.main-content .home-leadership-affiliation,
 .main-content .keynote-affiliation { font-size: 0.875rem; line-height: 1.45; margin: 0; }
 .main-content .keynote-status { font-size: 0.8rem; font-weight: 600; color: $grey-dk-100; margin: 0.35rem 0 0; }
 @media (max-width: 600px) { .keynote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 350px) { .keynote-grid { grid-template-columns: 1fr; } }
+@media (max-width: 350px) {
+  .home-committee .home-leadership-list,
+  .keynote-grid { grid-template-columns: 1fr; }
+}
