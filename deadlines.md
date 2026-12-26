@@ -11,7 +11,7 @@ nav_order: 2
 
 ## Main Conference
 
-[Registration opens]({{ '/registration/' | relative_url }}): December 25, 2026
+[Registration]({{ '/registration/' | relative_url }}) opened on December 25, 2026.
 
 | Event | Date | Countdown |
 |:--|:--|:--|
