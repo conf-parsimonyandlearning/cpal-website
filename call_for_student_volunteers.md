@@ -12,6 +12,8 @@ Help welcome participants to CPAL 2027 at [Hitotsubashi Hall in Tokyo]({{ '/venu
 
 **We especially welcome students who can assist attendees in both Japanese and English.** If you are more comfortable in one language, we still encourage you to apply.
 
+Selected student volunteers will receive a **full waiver of the CPAL 2027 registration fee** in exchange for their volunteer service.
+
 [Apply to volunteer (Google Form)](https://docs.google.com/forms/d/e/1FAIpQLSdR5NAumL3QuS6v_VlRvMlkvySUqL7y1g_tLFYW7hB0jbt6zQ/viewform){: .btn .btn-primary .fs-5 target="_blank" rel="noopener noreferrer" }
 
 ## How you can help

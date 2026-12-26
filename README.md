@@ -38,7 +38,7 @@ CPAL 2027 invites theoretical, methodological, empirical, and systems contributi
 
 ## News
 
-- [Call for Student Volunteers]({{ '/call_for_student_volunteers/' | relative_url }}) — We especially welcome students who can help attendees in both Japanese and English.
+- [Call for Student Volunteers]({{ '/call_for_student_volunteers/' | relative_url }}) — Selected volunteers receive a full registration fee waiver. We especially welcome students who can help attendees in both Japanese and English.
 
 - **December 25, 2026:** [Registration is now open]({{ '/registration/' | relative_url }}).
 
