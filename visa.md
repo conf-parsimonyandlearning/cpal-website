@@ -18,6 +18,8 @@ CPAL 2027 takes place **March 23–26, 2027** at [Hitotsubashi Hall in Tokyo, Ja
 
 ## How do I request a CPAL invitation letter?
 
+Invitation letters are available to registered participants who are presenting at CPAL 2027 or who work or study in its research areas. We review each request individually. If you are not presenting, please email [pcs@cpal.cc](mailto:pcs@cpal.cc) with your affiliation and a short description of your research **before you pay the registration fee**, so that we can confirm whether we can issue a letter.
+
 1. On the [registration page]({{ '/registration/' | relative_url }}), click **Register for CPAL 2027**. Create a SMART Conference account or sign in, then select **Participant Register**.
 2. Select **Yes** when asked “Do you need an invitation letter for a visa application?”
 3. Enter your **full name and nationality** exactly as shown on your passport. Submit the form and complete registration by paying the fee or applying a valid complimentary registration code.

@@ -32,6 +32,12 @@ Registration is handled by the conference secretariat (PCO, Inc.) through the SM
 
 CPAL 2027 is an **in-person conference** taking place **March 23–26, 2027** at **Hitotsubashi Hall in Tokyo, Japan**. See [Venue & Transportation]({{ '/venue/' | relative_url }}) for directions and maps.
 
+## Visa invitation letters
+
+Invitation letters are available to registered participants who are presenting at CPAL 2027 or who work or study in its research areas. We review each request individually. If you are not presenting, please email [pcs@cpal.cc](mailto:pcs@cpal.cc) with your affiliation and a short description of your research **before you pay the registration fee**, so that we can confirm whether we can issue a letter.
+
+If you need an invitation letter, select **Yes** in the registration form and enter your full name and nationality exactly as shown on your passport. See [Visa Information]({{ '/visa/' | relative_url }}) for the next steps and official guidance.
+
 ## Payment
 
 - **Credit card only:** Visa, Mastercard, JCB, American Express, Diners Club. UnionPay is not supported.
@@ -51,10 +57,6 @@ If you cancel your registration or are unable to attend, including because your 
 **Note:** the message "Your registration as a participant has been completed" appears before the registration form. **Your registration is complete only after payment, or after a valid complimentary registration code has been applied.**
 
 **Name badge:** Your display name and affiliation will be printed on your badge.
-
-## Visa invitation letters
-
-If you need an invitation letter, select **Yes** in the registration form and enter your full name and nationality exactly as shown on your passport. See [Visa Information]({{ '/visa/' | relative_url }}) for the next steps and official guidance.
 
 ## Contact
 
